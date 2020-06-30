@@ -1,1 +1,1 @@
-Experimenting with foo/gort style page names
+This is the foo-gort paradigm.
